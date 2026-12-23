@@ -1,0 +1,10 @@
+SnipX uses these free programs and files. Each one has its own licence.
+
+FFmpeg 9.0.2 (video), GPL version 3. Licence: resources\bin\FFMPEG-LICENSE.txt
+  Built by gyan.dev. Source code: https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz and https://www.gyan.dev/ffmpeg/builds/
+Electron and Chromium (the window), MIT and others. Licences: LICENSE and LICENSES.chromium.html
+Python 3.12 (captions). Licence: resources\python\LICENSE.txt
+faster-whisper, CTranslate2, tokenizers, NumPy and others.
+  Licences: in resources\python\Lib\site-packages, in the folders that end with .dist-info
+Microsoft Visual C++ runtime (msvcp140.dll, vcruntime140.dll and others), Microsoft Software License Terms
+Telugu speech model, Apache License 2.0: https://huggingface.co/ukta-app/whisper-telugu-ct2 and https://www.apache.org/licenses/LICENSE-2.0
