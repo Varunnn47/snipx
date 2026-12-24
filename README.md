@@ -14,8 +14,8 @@ Your projects are kept in the `data` folder inside the SnipX folder, so do not d
 
 ## What it does
 
-- Builds a first edit from raw clips in one of 24 styles
-- Timeline editing with up to 8 layers over the video, 38 transitions, keyframes, effects, text and stickers
+- Builds a first edit from raw clips in one of 45 styles
+- Timeline editing with up to 8 layers over the video, 80 transitions, 75 effects, keyframes, masks, text and stickers
 - Captions on your own PC with a Telugu speech model. Other languages need one download. The computer gets some words wrong, so check them
 - Colour wheels, curves, LUTs and scopes
 - Export up to 4K in H.264, H.265, AV1, VP9, ProRes and DNxHR
