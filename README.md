@@ -12,7 +12,7 @@ A video editor for Windows that works without internet. Drop your raw clips, get
 2. Open the **SnipX** folder and double-click **SnipX**. There is nothing to install.
 3. Windows may show a warning, because SnipX is not signed with a paid certificate. If you got the file from this page, click **More info**, then **Run anyway**.
 
-Your projects are kept in the `data` folder inside the SnipX folder, so do not delete it. Your own video files are never changed.
+Your projects are kept in the `data` folder inside the SnipX folder, so do not delete it. Your own video files are never changed. What SnipX does with your data is on the [privacy page](https://snipx-three.vercel.app/privacy).
 
 ## What it does
 
