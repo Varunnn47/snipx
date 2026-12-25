@@ -2,6 +2,8 @@
 
 A video editor for Windows that works without internet. Drop your raw clips, get a first edit, then check and fix everything by hand.
 
+**Website: [snipx-three.vercel.app](https://snipx-three.vercel.app)**
+
 **[Download SnipX for Windows](https://github.com/Varunnn47/snipx/releases/latest/download/SnipX-for-Windows.zip)** (about 506 MB, Windows 10 and 11, 64-bit)
 
 ## Open it the first time
