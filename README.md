@@ -4,7 +4,7 @@ A video editor for Windows that works without internet. Drop your raw clips, get
 
 **Website: [snipx-three.vercel.app](https://snipx-three.vercel.app)**
 
-**[Download SnipX for Windows](https://github.com/Varunnn47/snipx/releases/latest/download/SnipX-for-Windows.zip)** (about 562 MB, Windows 10 and 11, 64-bit)
+**[Download SnipX for Windows](https://github.com/Varunnn47/snipx/releases/latest/download/SnipX-for-Windows.zip)** (about 446 MB, Windows 10 and 11, 64-bit)
 
 ## Open it the first time
 
@@ -18,6 +18,9 @@ Your projects are kept in the `data` folder inside the SnipX folder, so do not d
 
 - Builds a first edit from raw clips in one of 65 styles, or from 116 templates
 - Timeline editing with up to 8 layers over the video, 90 transitions, 342 effects, 144 filters, keyframes, masks, text and stickers
+- Edit by text: cut words, and that moment leaves the video
+- My Kit: your logo, colours and caption look in one press
+- Photo posts, words on the screen while you film, and older versions of a project
 - Captions on your own PC with a Telugu speech model. Other languages need one download. The computer gets some words wrong, so check them
 - Background and watermark removers that run on your PC
 - Colour wheels, curves, LUTs and scopes

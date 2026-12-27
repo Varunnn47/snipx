@@ -11,6 +11,6 @@ MODNet, cuts out people, Apache License 2.0: https://github.com/ZHKKKe/MODNet an
 MediaPipe Selfie Segmentation, Google, Apache License 2.0: https://huggingface.co/onnx-community/mediapipe_selfie_segmentation
 U-2-Net (small), cuts out things, Apache License 2.0: https://github.com/xuebinqin/U-2-Net
 Microsoft Visual C++ runtime (msvcp140.dll, vcruntime140.dll and others), Microsoft Software License Terms
-Telugu speech model, Apache License 2.0: https://huggingface.co/ukta-app/whisper-telugu-ct2 and https://www.apache.org/licenses/LICENSE-2.0
+Telugu speech model, MIT License: IndicConformer by AI4Bharat, https://huggingface.co/OpenVoiceOS/ai4bharat-indicconformer-te-onnx
 201 fonts from the Google Fonts collection, SIL Open Font License 1.1 (10 of them Apache License 2.0): https://github.com/google/fonts
   Licences: resources\app\fonts, a text file next to every font
