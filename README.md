@@ -19,12 +19,14 @@ Your projects are kept in the `data` folder inside the SnipX folder, so do not d
 - Builds a first edit from raw clips in one of 65 styles, or from 116 templates
 - Timeline editing with up to 8 layers over the video, 90 transitions, 342 effects, 144 filters, keyframes, masks, text and stickers
 - Edit by text: cut words, and that moment leaves the video
+- Shorts from a long video: finds parts that may work well from what you say, and makes each one a video
+- Favourites: a star on any effect, filter, transition or sticker
 - My Kit: your logo, colours and caption look in one press
 - Photo posts, words on the screen while you film, and older versions of a project
 - Captions on your own PC with a Telugu speech model. Other languages need one download. The computer gets some words wrong, so check them
 - Background and watermark removers that run on your PC
 - Colour wheels, curves, LUTs and scopes
-- Export up to 4K in H.264, H.265, AV1, VP9, ProRes and DNxHR
+- Export up to 4K in H.264, H.265, AV1, VP9, ProRes and DNxHR. Exporting again after a small change makes only what changed
 
 ## Other people's work inside SnipX
 
